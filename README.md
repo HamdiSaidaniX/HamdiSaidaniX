@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Hamdi!
 
-<!--
-**HamdiSaidaniX/HamdiSaidaniX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full-Stack Developer & Open Source Enthusiast
 
-Here are some ideas to get you started:
+I'm a passionate developer focused on building useful utilities and contributing to the open-source community. Currently, I'm working on enhancing developer tools and creating seamless web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- Frontend: React, Next.js, TypeScript, Tailwind CSS
+- - Backend: Node.js, Express
+  - - Tools: Git, GitHub Actions, Vercel
+   
+    - ### Current Projects
+    - - [JSON to YAML Converter](https://jsontoyamlconverter.com) - A fast and reliable utility for developers.
+      - - Contributing to jam-dev-utilities - Improving XML to JSON conversion and more.
+       
+        - ### How to reach me
+        - - Website: [jsontoyamlconverter.com](https://jsontoyamlconverter.com)
+          - - GitHub: [@HamdiSaidaniX](https://github.com/HamdiSaidaniX)
+           
+            - ---
+            Building the future, one commit at a time.
+            
